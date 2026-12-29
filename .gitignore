@@ -1,0 +1,45 @@
+# dependencies & build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# bundled local tools (ffmpeg download made by `npm run setup`)
+.tools/
+
+# runtime data: downloaded tracks, separated stems, temp files, model caches
+backend/data/
+backend/models/
+*.onnx
+*.pth
+*.th
+*.ckpt
+
+# local env / secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
+cookies.txt
+*_cookies.txt
+
+# logs & test output
+*.log
+npm-debug.log*
+coverage/
+playwright-report/
+test-results/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

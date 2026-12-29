@@ -1,0 +1,26 @@
+services:
+  micthong90:
+    build:
+      context: .
+      args:
+        # เปลี่ยนเป็น https://download.pytorch.org/whl/cu128 เมื่อใช้ GPU NVIDIA (ต้องมี NVIDIA Container Toolkit + `--gpus all`)
+        TORCH_INDEX_URL: https://download.pytorch.org/whl/cpu
+    image: micthong90:latest
+    container_name: micthong90
+    ports:
+      - "8000:8000"
+    environment:
+      TZ: Asia/Bangkok
+      # ถ้าอยู่หลัง reverse proxy / โดเมนจริง ให้จำกัด origin:
+      # CORS_ORIGINS: https://karaoke.example.com
+      # ถ้าต้องใช้คุกกี้ YouTube: mount ไฟล์ cookies.txt เข้า container แล้วเปิดบรรทัดนี้
+      # YTDLP_COOKIES: /data/cookies.txt
+      # YTDLP_PROXY: http://host.docker.internal:7890
+      # DEMUCS_DEVICE: cpu
+    volumes:
+      - micthong90_data:/data
+      # - ./cookies.txt:/data/cookies.txt:ro
+    restart: unless-stopped
+
+volumes:
+  micthong90_data:

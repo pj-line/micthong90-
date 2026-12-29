@@ -1,0 +1,51 @@
+{
+  "name": "ไมค์ทอง 90 — คาราโอเกะไทยยุค 90",
+  "short_name": "ไมค์ทอง 90",
+  "description": "คาราโอเกะไทยสไตล์วิดีโอซีดี ดึงเพลงจาก YouTube ตัดเสียงร้อง แยก 6 แทร็ก ปรับคีย์ และเนื้อร้องวิ่งซิงก์แบบไทยยุค 90",
+  "lang": "th",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0f0623",
+  "theme_color": "#12082e",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "ห้องเพลงของฉัน",
+      "short_name": "ห้องเพลง",
+      "description": "เปิดรายการเพลงคาราโอเกะที่พร้อมร้องแล้ว",
+      "url": "/#library",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

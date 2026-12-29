@@ -1,0 +1,25 @@
+.git
+.gitignore
+.gitattributes
+.env
+.env.*
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# dependencies & build output are rebuilt inside the image
+**/node_modules
+frontend/dist
+**/.venv
+**/__pycache__
+**/*.pyc
+
+# local tools, runtime data and model caches must never end up in the image
+.tools
+backend/data
+backend/models
+
+# docs / local noise
+*.log
+*.md
+start.bat
