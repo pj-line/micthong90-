@@ -1,8 +1,10 @@
 # Line-ending normalisation for a repo shared between Windows / macOS / Linux.
 * text=auto eol=lf
 
-*.bat text eol=crlf
-*.cmd text eol=crlf
+# Keep Windows batch files byte-for-byte with CRLF endings (cmd.exe misparses
+# UTF-8 Thai text when a .bat file uses bare LF, e.g. after a ZIP download).
+*.bat -text
+*.cmd -text
 
 *.png binary
 *.jpg binary
